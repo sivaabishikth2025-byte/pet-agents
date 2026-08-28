@@ -1,3 +1,6 @@
+# Tools (local only)
+.tools/
+
 # Dependencies
 node_modules/
 .pnp
